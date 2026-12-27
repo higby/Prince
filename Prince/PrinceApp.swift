@@ -12,8 +12,8 @@ struct PrinceApp: App {
 	@State private var isPresented: Bool = false
 
     var body: some Scene {
-        WindowGroup {
-            ContentView()
+		WindowGroup(id: "main") {
+			ContentView()
 				.sheet(isPresented: $isPresented) {
 					NewSourceSheet()
 				}
@@ -25,6 +25,9 @@ struct PrinceApp: App {
 			CommandGroup(replacing: .newItem) {
 				NewSourceButton(isPresented: $isPresented)
 				.keyboardShortcut("N")
+				
+				NewWindowButton()
+				.keyboardShortcut("N", modifiers: [.control, .command])
 			}
 		}
     }
