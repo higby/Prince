@@ -9,9 +9,23 @@ import SwiftUI
 
 @main
 struct PrinceApp: App {
+	@State private var isPresented: Bool = false
+
     var body: some Scene {
         WindowGroup {
             ContentView()
+				.sheet(isPresented: $isPresented) {
+					NewSourceSheet()
+				}
+				.toolbar {
+					NewSourceButton(isPresented: $isPresented)
+				}
         }
+		.commands {
+			CommandGroup(replacing: .newItem) {
+				NewSourceButton(isPresented: $isPresented)
+				.keyboardShortcut("N")
+			}
+		}
     }
 }
