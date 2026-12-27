@@ -8,14 +8,15 @@
 import SwiftUI
 
 struct ContentView: View {
+	@State private var route: AppRoute = .sources
+
     var body: some View {
-        VStack {
-            Image(systemName: "crown")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Prince")
-        }
-        .padding()
+		NavigationSplitView {
+			SidebarView(route: $route)
+		} detail: {
+			route.view()
+			.navigationTitle(route.title)
+		}
     }
 }
 
