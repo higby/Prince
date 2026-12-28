@@ -10,6 +10,7 @@ import Foundation
 struct Source {
 	var url: URL
 	var contentType: ContentType
+	var content: [Media]
 	
 	enum ContentType {
 		case movie
