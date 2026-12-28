@@ -8,14 +8,14 @@
 import SwiftUI
 
 struct MediaTypePicker: View {
-	@Binding var mediaTypeSelection: MediaType
+	@Binding var mediaTypeSelection: Source.ContentType
 
     var body: some View {
 		Picker("Media Type:", selection: $mediaTypeSelection) {
 			Text("Movies")
-				.tag(MediaType.movie)
+				.tag(Source.ContentType.movie)
 			Text("TV Shows")
-				.tag(MediaType.tvShow)
+				.tag(Source.ContentType.tvShow)
 				.disabled(true)
 		}
 		.pickerStyle(.inline)

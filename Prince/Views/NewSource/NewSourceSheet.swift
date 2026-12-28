@@ -9,7 +9,7 @@ import SwiftUI
 
 struct NewSourceSheet: View {
 	@State private var labelInput: String = ""
-	@State private var mediaTypeSelection: MediaType = .movie
+	@State private var mediaTypeSelection: Source.ContentType = .movie
 	@State private var mediaSourceSelection: URL?
 		
 	@Environment(\.dismiss) private var dismiss
