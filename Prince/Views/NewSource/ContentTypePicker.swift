@@ -1,5 +1,5 @@
 //
-//  MediaTypePicker.swift
+//  ContentTypePicker.swift
 //  Prince
 //
 //  Created by Branden Higby on 12/26/26.
@@ -7,11 +7,11 @@
 
 import SwiftUI
 
-struct MediaTypePicker: View {
-	@Binding var mediaTypeSelection: Source.ContentType
+struct ContentTypePicker: View {
+	@Binding var contentTypeSelection: Source.ContentType
 
     var body: some View {
-		Picker("Media Type:", selection: $mediaTypeSelection) {
+		Picker("Content Type:", selection: $contentTypeSelection) {
 			Text("Movies")
 				.tag(Source.ContentType.movie)
 			Text("TV Shows")

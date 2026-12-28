@@ -15,7 +15,7 @@ struct PrinceApp: App {
 		WindowGroup(id: "main") {
 			ContentView()
 				.sheet(isPresented: $isPresented) {
-					NewSourceSheet()
+					NewSourceView()
 				}
 				.toolbar {
 					NewSourceButton(isPresented: $isPresented)
