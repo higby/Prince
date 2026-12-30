@@ -28,8 +28,6 @@ struct NewSourceView: View {
 		}
 		.padding()
 	}
-	
-	
 }
 
 #Preview {

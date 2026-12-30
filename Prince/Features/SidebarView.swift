@@ -9,7 +9,7 @@ import SwiftUI
 
 struct SidebarView: View {
 	@Binding var route: AppRoute
-
+	
 	var body: some View {
 		List(selection: $route) {
 			ForEach(AppRoute.allCases, id:\.title) { route in

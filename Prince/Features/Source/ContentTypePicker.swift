@@ -10,7 +10,7 @@ import SwiftUI
 struct ContentTypePicker: View {
 	@Binding var contentTypeSelection: Source.ContentType
 
-    var body: some View {
+	var body: some View {
 		Picker("Content Type:", selection: $contentTypeSelection) {
 			Text("Movies")
 				.tag(Source.ContentType.movie)
@@ -19,5 +19,5 @@ struct ContentTypePicker: View {
 				.disabled(true)
 		}
 		.pickerStyle(.inline)
-    }
+	}
 }

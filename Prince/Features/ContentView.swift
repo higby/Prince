@@ -15,7 +15,7 @@ struct ContentView: View {
 			SidebarView(route: $route)
 		} detail: {
 			route.view()
-			.navigationTitle(route.title)
+				.navigationTitle(route.title)
 		}
     }
 }

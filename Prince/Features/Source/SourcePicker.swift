@@ -10,10 +10,10 @@ import UniformTypeIdentifiers
 
 struct SourcePicker: View {
 	@State private var isPresented: Bool = false
-
+	
 	@Binding var sourceSelection: URL?
 	
-    var body: some View {
+	var body: some View {
 		Button(sourceSelection?.relativePath ?? "Choose a directory.") {
 			isPresented.toggle()
 		}
@@ -26,6 +26,6 @@ struct SourcePicker: View {
 				print(error)
 			}
 		}
-		.buttonSizing(.flexible)
-    }
+					  .buttonSizing(.flexible)
+	}
 }

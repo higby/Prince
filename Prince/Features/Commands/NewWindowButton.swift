@@ -18,5 +18,5 @@ struct NewWindowButton: View {
 }
 
 #Preview {
-    NewWindowButton()
+	NewWindowButton()
 }
